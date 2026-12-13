@@ -5,7 +5,7 @@
 [![PyPI - Version](https://img.shields.io/pypi/v/sluarch?logo=pypi)](https://pypi.python.org/pypi/sluarch)
 [![Conda (channel only)](https://img.shields.io/conda/vn/conda-forge/sluarch?logo=anaconda&color=green)](https://anaconda.org/conda-forge/sluarch)
 [![PyPI pyversions](https://img.shields.io/pypi/pyversions/sluarch.svg?logo=python)](https://pypi.python.org/pypi/sluarch)
-[![License](https://img.shields.io/pypi/l/sluarch?logo=apache)](LICENSE)
+[![License](https://img.shields.io/pypi/l/sluarch?logo=apache)](https://github.com/sjg2203/SluArch/blob/main/LICENSE)
 [![Security: bandit](https://img.shields.io/badge/security-bandit-yellow.svg)](https://github.com/PyCQA/bandit)
 [![PyPI - Status](https://img.shields.io/pypi/status/sluarch)](https://pypi.python.org/pypi/sluarch)
 [![Hit](https://img.shields.io/endpoint?url=https%3A%2F%2Fhits.dwyl.com%2Fsjg2203%2FSluArch.svg&color=red)](http://hits.dwyl.com/sjg2203/SluArch)
@@ -14,7 +14,7 @@
 [SlµArch](https://github.com/sjg2203/SluArch) (Sleep MicroArchitecture): a Python package to analyse sleep microarchitecture.
 
 > [!NOTE]
-> SlµArch supports Python 3.11–3.15. Runtime and optional dependencies are defined in [pyproject.toml](pyproject.toml).
+> SlµArch supports Python 3.11–3.15. Runtime and optional dependencies are defined in [pyproject.toml](https://github.com/sjg2203/SluArch/blob/main/pyproject.toml).
 
 ## Citation [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.11204061.svg)](https://doi.org/10.5281/zenodo.11204061)
 
@@ -31,7 +31,7 @@ Contributions are welcome, so feel free to submit a [pull request](https://githu
 
 To report a bug, please open a new [issue](https://github.com/sjg2203/SluArch/issues).
 
-Note that this program is provided with NO WARRANTY OF ANY KIND under Apache 2.0 [license](LICENSE).
+Note that this program is provided with NO WARRANTY OF ANY KIND under Apache 2.0 [license](https://github.com/sjg2203/SluArch/blob/main/LICENSE).
 
 ## Installation
 
