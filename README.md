@@ -45,7 +45,7 @@ conda install conda-forge::sluarch
 ```
 
 - Using
-  pip [![Pypi package](https://github.com/sjg2203/SluArch/actions/workflows/pypi_publish.yml/badge.svg?branch=main)](https://github.com/sjg2203/SluArch/actions/workflows/pypi_publish.yml) [![PyPI - Wheel](https://img.shields.io/pypi/wheel/SluArch)](https://pypi.python.org/pypi/sluarch)
+  pip [![Pypi package](https://github.com/sjg2203/SluArch/actions/workflows/publish.yml/badge.svg?branch=main)](https://github.com/sjg2203/SluArch/actions/workflows/publish.yml) [![PyPI - Wheel](https://img.shields.io/pypi/wheel/SluArch)](https://pypi.python.org/pypi/sluarch)
 
 ```python
 pip install sluarch
