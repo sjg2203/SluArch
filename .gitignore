@@ -11,3 +11,4 @@ dist/
 docs/_build/
 docs/autoapi/
 .DS_Store
+bandit.sarif
