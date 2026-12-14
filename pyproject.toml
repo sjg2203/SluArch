@@ -22,7 +22,7 @@ classifiers = [
 ]
 dependencies = [
 	"mne>=1.13.2",
-	"numpy>=1.25.0",
+	"numpy>=2.4.6",
 	"scipy>=1.17.1",
 ]
 readme = "README.md"
