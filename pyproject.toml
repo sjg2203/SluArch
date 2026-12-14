@@ -36,7 +36,7 @@ Issues = "https://github.com/sjg2203/SluArch/issues"
 test = ["pytest>=8"]
 lint = ["ruff==0.17.7"]
 docs = ["myst-nb>=1.2", "sphinx>=8", "sphinx-autoapi>=3.6", "sphinx-rtd-theme>=3.0"]
-release = ["build>=1.2", "twine>=6"]
+release = ["build>=1.6.1", "twine>=6"]
 
 [tool.poetry]
 include = [
