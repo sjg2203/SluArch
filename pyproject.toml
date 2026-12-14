@@ -21,7 +21,7 @@ classifiers = [
 	"Programming Language :: Python :: 3.15",
 ]
 dependencies = [
-	"mne>=1.6.0",
+	"mne>=1.13.2",
 	"numpy>=1.25.0",
 	"scipy>=1.17.1",
 ]
