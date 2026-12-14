@@ -35,7 +35,7 @@ Issues = "https://github.com/sjg2203/SluArch/issues"
 [project.optional-dependencies]
 test = ["pytest>=9.2.0"]
 lint = ["ruff==0.17.7"]
-docs = ["myst-nb>=1.4.0", "sphinx>=9.0.4", "sphinx-autoapi>=3.9.0", "sphinx-rtd-theme>=3.0"]
+docs = ["myst-nb>=1.4.0", "sphinx>=9.0.4", "sphinx-autoapi>=3.9.0", "sphinx-rtd-theme>=3.1.0"]
 release = ["build>=1.6.1", "twine>=6"]
 
 [tool.poetry]
